@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 300">
+  <circle cx="100" cy="150" r="30" fill="#42b983" opacity="0.8"/>
+  <circle cx="250" cy="150" r="30" fill="#3498db" opacity="0.8"/>
+  <circle cx="400" cy="150" r="30" fill="#e74c3c" opacity="0.8"/>
+  <path d="M100 150h150M250 150h150" stroke="#2c3e50" stroke-width="3" stroke-dasharray="5,5" fill="none"/>
+  <path d="M70 150a30 30 0 0130-30M130 150a30 30 0 0030-30M220 150a30 30 0 0130-30M280 150a30 30 0 0030-30M370 150a30 30 0 0130-30M430 150a30 30 0 0030-30" stroke="#2c3e50" stroke-width="2" fill="none"/>
+  <circle cx="100" cy="80" r="20" fill="#f1c40f" opacity="0.8"/>
+  <circle cx="400" cy="220" r="20" fill="#9b59b6" opacity="0.8"/>
+  <path d="M100 100v50M400 170v50" stroke="#2c3e50" stroke-width="2" stroke-dasharray="3,3" fill="none"/>
+</svg>
